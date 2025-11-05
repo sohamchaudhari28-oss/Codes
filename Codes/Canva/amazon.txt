@@ -1,0 +1,38 @@
+Paper Prototype for Amazon App:
+Screen 1: Home Page
+Elements: Amazon logo, search bar, category icons, product recommendations.
+Interaction: User can search for products, browse categories, and view recommendations.
+Screen 2: Product Listing
+Elements: Product images, titles, prices, filters, sort options.
+Interaction: User can view product details, apply filters, and sort products.
+Screen 3: Product Details
+Elements: Product image, title, price, description, reviews, add to cart button.
+Interaction: User can read product details, reviews, and add the product to the cart.
+Screen 4: Cart
+Elements: Product images, titles, prices, quantity selectors, total price, checkout button.
+Interaction: User can view items in the cart, adjust quantities, and proceed to checkout.
+Screen 5: Checkout
+Elements: Shipping address, payment options, order summary, place order button.
+Interaction: User can enter shipping details, select payment method, review the order, and place the order.
+Observation Table for Amazon Elements:
+Sr. No	Element	Observation	Interaction Styles	Input	Output
+1	Search Bar	Clearly visible, responsive to input.	Direct Manipulation, Selection	Text Input	Search Results, Products
+2	Product Filters	Filters are visible, easy to apply.	Direct Manipulation, Selection	Checkbox, Slider	Filtered Products
+3	Product Details	Clear product information, reviews visible.	Direct Manipulation, Selection	Tap	Detailed Product Info
+4	Add to Cart Button	Prominent, changes state upon selection.	Direct Manipulation, Selection	Tap	Product Added to Cart
+5	Quantity Selector	Easy to adjust, responsive to input.	Direct Manipulation, Selection	Plus/Minus Buttons	Updated Cart Total
+6	Place Order Button	Clearly visible, positioned well.	Direct Manipulation, Selection	Tap	Order Confirmation
+Principles Achieved and Justification:
+Sr. No	Principles Achieved	Justification
+1	Consistency	Consistent design elements like button placement and labeling ensure uniformity throughout the application.
+2	Visibility	Important elements like search bar, product details, and checkout buttons are clearly visible and easy to locate.
+3	Efficiency	Streamlined processes, such as product filtering and checkout steps, enhance the overall user experience.
+4	Feedback	Visual cues like button states and confirmation messages provide feedback, ensuring users understand their actions.
+5	Error Prevention and Recovery	Clear instructions and intuitive design reduce the likelihood of errors, promoting a seamless user experience.
+Element Observation Table:
+Sr. No	Element	Observation	Improvement/Corrections
+1	Search Bar	Responsive, but consider adding auto-suggestions for ease of use.	Implement auto-suggestions based on user input for better search.
+2	Product Filters	Functional, but consider adding more filter options for user preference.	Expand filter options based on common user search criteria.
+3	Add to Cart Button	Prominent, but consider adding a subtle animation upon selection.	Implement a subtle animation to provide visual feedback when the product is added to the cart.
+4	Quantity Selector	Easy to use, but consider adding a 'Max Quantity' label for clarity.	Include a label indicating the maximum quantity allowed for each product.
+5	Place Order Button	Clearly visible, but consider adding a confirmation dialog for security.	Implement a confirmation dialog to confirm user intent before placing the order.

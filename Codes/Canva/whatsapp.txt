@@ -1,0 +1,22 @@
+Sr. No	Principles Achieved	Justification
+1	Simplicity	The design maintains a simple and clean layout, focusing on essential elements to reduce complexity.
+2	Consistency	Consistent elements like the WhatsApp logo, chat layout, and input fields are used throughout screens.
+3	Visibility	Important elements such as chat input field and buttons are clearly visible, aiding user interaction.
+4	Feedback	Visual cues, such as changing button states, provide feedback to users after interactions (e.g., button press).
+5	Efficiency	The design minimizes the number of steps needed for essential tasks like entering phone number and verification code.
+6	Error Prevention and Recovery	Clear instructions and user-friendly input fields reduce the likelihood of errors during phone number verification.
+7	Flexibility and Efficiency	Users can easily switch between chats and send messages, enhancing the overall efficiency and flexibility of the app.
+1	Learnability	The intuitive layout and familiar chat app conventions enable users to quickly grasp the app's functionality, reducing the learning curve for new users.
+2	Affordance	Interactive elements, such as buttons, are designed to look clickable, indicating their functionality and encouraging user engagement.
+3	Forgiveness	Users are allowed to easily correct mistakes, such as mistyped phone numbers, by providing clear feedback and options for editing.
+4	Memorability	Important actions and features, like the "Get Started" button and chat input field, are consistently placed, aiding users in recalling their location and functionality across screens.
+
+
+
+Element Observation Table:
+Sr. No	Element	Observation	Improvement/Corrections
+1	"Get Started" Button	Clearly visible, positioned well.	Consider testing different button colors for visibility.
+2	Phone Number Input Field	Easily accessible, properly labeled.	Ensure proper validation messages for incorrect inputs.
+3	Verification Code Field	Clearly visible, user-friendly.	Add option for resend code if user doesn't receive it.
+4	Chat List	Neat layout, recent chats displayed.	Consider adding sorting options for user preference.
+5	Chat Input Field	Clearly visible, proper size.	Implement typing indicators for real-time communication.

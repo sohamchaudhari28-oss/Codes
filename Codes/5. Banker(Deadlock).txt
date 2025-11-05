@@ -1,0 +1,85 @@
+import java.util.*;
+public class BankersAlgorithm {
+ int processes, resources;
+ int[][] allocation;
+ int[][] max;
+ int[][] need;
+ int[] available;
+ public BankersAlgorithm(int p, int r) {
+ processes = p;
+ resources = r;
+ allocation = new int[p][r];
+ max = new int[p][r];
+ need = new int[p][r];
+ available = new int[r];
+ }
+ // Calculate Need matrix
+ void calculateNeed() {
+ for (int i = 0; i < processes; i++) {
+ for (int j = 0; j < resources; j++) {
+ need[i][j] = max[i][j] - allocation[i][j];
+ }
+ }
+ }
+ // Safety algorithm
+ boolean isSafe() {
+ boolean[] finish = new boolean[processes];
+ int[] work = Arrays.copyOf(available, resources);
+ List<Integer> safeSequence = new ArrayList<>();
+ int count = 0;
+ while (count < processes) {
+ boolean found = false;
+ for (int p = 0; p < processes; p++) {
+ if (!finish[p]) {
+ int j;
+ for (j = 0; j < resources; j++) {
+ if (need[p][j] > work[j]) break;
+ }
+ if (j == resources) {
+ for (int k = 0; k < resources; k++) {
+ work[k] += allocation[p][k];
+ }
+ safeSequence.add(p);
+ finish[p] = true;
+ found = true;
+ count++;
+ }
+ }
+ }
+ if (!found) {
+ System.out.println("System is NOT in a safe state (deadlock possible).");
+ return false;
+ }
+ }
+ System.out.println("System is in a SAFE state.");
+ System.out.println("Safe Sequence: " + safeSequence);
+ return true;
+ }
+ public static void main(String[] args) {
+ Scanner sc = new Scanner(System.in);
+ System.out.print("Enter number of processes: ");
+ int p = sc.nextInt();
+ System.out.print("Enter number of resources: ");
+ int r = sc.nextInt();
+ BankersAlgorithm ba = new BankersAlgorithm(p, r);
+ System.out.println("Enter Allocation Matrix:");
+ for (int i = 0; i < p; i++) {
+ for (int j = 0; j < r; j++) {
+ ba.allocation[i][j] = sc.nextInt();
+ }
+ }
+ System.out.println("Enter Max Matrix:");
+ for (int i = 0; i < p; i++) {
+ for (int j = 0; j < r; j++) {
+ ba.max[i][j] = sc.nextInt();
+ }
+ }
+ System.out.println("Enter Available Resources:");
+ for (int j = 0; j < r; j++) {
+ ba.available[j] = sc.nextInt();
+ }
+ ba.calculateNeed();
+ ba.isSafe();
+ sc.close();
+ }
+}
